@@ -1,0 +1,13 @@
+History and Physical
+
+Patient: {{ PATIENT_NAME }}, {{ AGE }} years old, {{ GENDER }}
+
+Chief complaint: {{ CHIEF_COMPLAINT }}
+
+Past medical history includes {{ PAST_MEDICAL_HISTORY }}.
+
+Social history: The patient is a {{ OCCUPATION }} living in {{ CITY }}.
+
+Physical exam by Dr. {{ PROVIDER }} revealed {{ PHYSICAL_EXAM_FINDINGS }}.
+
+Plan: {{ TREATMENT_PLAN }}.

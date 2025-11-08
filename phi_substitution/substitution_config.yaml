@@ -1,0 +1,134 @@
+# substitution_config.yaml
+
+NAME:
+  strategy: "dummy"
+  dataset: "faker"
+  consistency: true
+  casing: "title"
+
+PATIENT_NAME:
+  strategy: "dummy"
+  dataset: "faker"
+  consistency: true
+  casing: "title"
+
+FIRST_NAME:
+  strategy: "dummy"
+  dataset: "faker"
+  consistency: true
+  casing: "title"
+
+LAST_NAME:
+  strategy: "dummy"
+  dataset: "faker"
+  consistency: true
+  casing: "title"
+
+ADDRESS:
+ strategy: "dummy"
+ dataset: "faker"
+ consistency: true
+ casing: "title"
+
+CITY:
+ strategy: "dummy"
+ dataset: "faker"
+ consistency: true
+ casing: "title"
+
+GEOGRAPHIC_LOCATION:
+ strategy: "dummy"
+ dataset: "faker"
+ consistency: true
+ casing: "title"
+
+BIRTHPLACE:
+ strategy: "dummy"
+ dataset: "faker"
+ consistency: true
+ casing: "title"
+
+OCCUPATION:
+ strategy: "dummy"
+ dataset: "faker"
+ consistency: true
+ casing: "title"
+
+FACILITY:
+  strategy: "dummy"
+  dataset: "faker"
+  consistency: true
+  casing: "title"
+
+PROVIDER:
+  strategy: "dummy"
+  dataset: "faker"
+  consistency: true
+  casing: "title"
+
+ZIP_CODE:
+ strategy: "dummy"
+ dataset: "faker"
+ consistency: true
+ casing: "title"
+
+ZIP_CODE_US:
+ strategy: "dummy"
+ dataset: "faker"
+ consistency: true
+ casing: "title"
+
+EMAIL:
+ strategy: "dummy"
+ dataset: "faker"
+ consistency: true
+ casing: "title"
+
+LOCATION:
+  strategy: "dummy"
+  dataset: "faker"
+  consistency: true
+  casing: "title"
+
+DATE:
+  strategy: "shift"
+  range_days: 90
+  preserve_temporal_order: true
+
+DATE_ISO:
+  strategy: "shift"
+  range_days: 90
+  preserve_temporal_order: true
+
+DATE_US:
+  strategy: "shift"
+  range_days: 90
+  preserve_temporal_order: true
+
+AGE:
+  strategy: "shift"
+  range_years: 5
+
+SSN:
+  strategy: "hash"
+  hash_function: "sha256"
+  salt: "my_secret_salt"
+
+DRIVERS_LICENSE:
+  strategy: "hash"
+  hash_function: "sha256"
+
+PASSPORT_NUMBER:
+  strategy: "hash"
+  hash_function: "sha256"
+
+PHONE:
+  strategy: "dummy"
+  dataset: "faker"
+  consistency: true
+  casing: "preserve"
+
+DEFAULT:
+  strategy: "none"
+  mask_char: "*"
+  consistency: false

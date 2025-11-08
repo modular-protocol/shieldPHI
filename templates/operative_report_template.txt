@@ -1,0 +1,15 @@
+Operative Report
+
+Patient: {{ PATIENT_NAME }}, surgery date: {{ SURGERY_DATE }}
+
+Procedure performed by Dr. {{ SURGEON_NAME }} at {{ FACILITY }}.
+
+Indications: {{ SURGICAL_INDICATIONS }}.
+
+Findings: {{ SURGICAL_FINDINGS }}.
+
+Outcome: {{ SURGICAL_OUTCOME }}
+
+{{ CLOSING_REMARKS }}
+
+Follow-up appointment scheduled for {{ FOLLOWUP_DATE }}.

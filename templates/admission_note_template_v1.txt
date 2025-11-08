@@ -1,0 +1,17 @@
+Patient {{ PATIENT_NAME }} with Age: {{ AGE }}  and Gender: {{ GENDER }}, was admitted to {{ FACILITY }} on {{ ADMISSION_DATE }} for evaluation of {{ PRIMARY_CONDITION_CODE }} ({{ PRIMARY_CONDITION_LABEL }}){% if SECONDARY_CONDITION_CODE and SECONDARY_CONDITION_LABEL %} and {{ SECONDARY_CONDITION_CODE }} ({{ SECONDARY_CONDITION_LABEL }}){% endif %}.
+
+Identifying information recorded:
+- SSN: {{ SSN }}
+- Birthplace: {{ CITY }}
+- Address: {{ ADDRESS }}, ZIP: {{ ZIP_CODE }}
+- Driver's license number: {{ DRIVERS_LICENSE }}
+- Passport number: {{ PASSPORT_NUMBER }}
+- Occupation: {{ OCCUPATION }}
+
+The attending provider was Dr. {{ PROVIDER }}.
+
+Family history includes the patient's {{ RELATIVE }}, diagnosed with {{ FAMILY_DIAGNOSIS }}.
+
+Additional notes: {{ ADDITIONAL_NOTES }}.
+
+{{ CLOSING_REMARKS }}

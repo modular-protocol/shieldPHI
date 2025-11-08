@@ -1,0 +1,17 @@
+Referral Note
+
+Referred by Dr. {{ REFERRING_PROVIDER }} on {{ REFERRAL_DATE }}.
+
+Patient {{ PATIENT_NAME }}, aged {{ AGE }}, presents with complaints related to {{ PRIMARY_CONDITION_CODE }} ({{ PRIMARY_CONDITION_LABEL }}){% if SECONDARY_CONDITION_CODE and SECONDARY_CONDITION_LABEL %} and {{ SECONDARY_CONDITION_CODE }} ({{ SECONDARY_CONDITION_LABEL }}){% endif %}.
+
+Patient contact info on file:
+- Address: {{ ADDRESS }}, ZIP {{ ZIP_CODE }}
+- Phone: {{ FACILITY_PHONE }}
+
+Relevant lab results indicate {{ LAB_RESULT }}.
+
+Recommending specialist consultation for further evaluation.
+
+Please contact {{ FACILITY }} at {{ FACILITY_PHONE }} for appointment scheduling.
+
+{{ CLOSING_REMARKS }}

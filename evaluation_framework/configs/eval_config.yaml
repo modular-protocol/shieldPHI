@@ -1,0 +1,20 @@
+# evaluation_framework/configs/eval_config.yaml
+
+evaluation_settings:
+  # Paths to input data
+  substituted_notes_dir: '../output/substituted_notes' # Contains substituted_text and replacements
+  original_notes_path: '../output/generated_notes/all_synthetic_notes_reduced_100.json' # Needs original phi_spans
+  audit_reports_dir: '../output/audit_reports' # Contains audit reports with QID, Leakage, Risk Tier
+
+  # --- NEW: Path to the main detection_config.yaml
+  detection_config_for_eval: '../phi_detection/configs/detection_config.yaml'
+
+  # Output directory for evaluation results (per-note and aggregate)
+  evaluation_results_dir: '../output/evaluation_results'
+
+  # Audit thresholds (copied from audit_config.yaml for consistency, used for aggregate counts)
+  risk_thresholds:
+    qid_uniqueness_high: 0.8  # QID score above this is high risk
+    semantic_leakage_high: 0.7
+    mlm_predictability_high: 0.6
+    membership_inference_high: 0.7

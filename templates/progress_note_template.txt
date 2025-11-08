@@ -1,0 +1,16 @@
+Progress Note - {{ NOTE_DATE }}
+
+Patient {{ PATIENT_NAME }} is currently under care at {{ FACILITY }}.
+
+The patient's current diagnoses include {{ PRIMARY_CONDITION_CODE }} ({{ PRIMARY_CONDITION_LABEL }}){% if SECONDARY_CONDITION_CODE and SECONDARY_CONDITION_LABEL %} and {{ SECONDARY_CONDITION_CODE }} ({{ SECONDARY_CONDITION_LABEL }}){% endif %}.
+
+Current medications include {{ MEDICATION_1 }} and {{ MEDICATION_2 }}.
+
+Nurse {{ NURSE_NAME }} reported no new complaints since last visit.
+
+Next follow-up scheduled for {{ FOLLOWUP_DATE }}.
+
+Signed, Dr. {{ PROVIDER }}.
+
+{{ CLOSING_REMARKS }}
+

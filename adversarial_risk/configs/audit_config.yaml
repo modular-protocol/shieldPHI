@@ -1,0 +1,50 @@
+# adversarial_risk/configs/audit_config.yaml
+
+# Configuration for Adversarial Risk Audit
+audit_settings:
+  # Path to the directory containing substituted notes (individual JSONs)
+  substituted_notes_dir: '../output/substituted_notes'
+  # Path to the directory containing original generated notes (a single JSON file with a list of notes)
+  original_notes_path: '../output/generated_notes/all_synthetic_notes.json'
+
+  # Output directory for audit reports
+  audit_reports_dir: '../output/audit_reports'
+
+  # Thresholds for risk tier assignment
+  risk_thresholds:
+    qid_uniqueness_high: 0.8  # QID score above this is high risk
+    semantic_leakage_high: 0.7 # Semantic similarity above this is high risk
+    mlm_predictability_high: 0.6 # Placeholder for future
+    membership_inference_high: 0.7 # Placeholder for future
+
+    qid_uniqueness_medium: 0.5
+    semantic_leakage_medium: 0.4
+    mlm_predictability_medium: 0.3 # Placeholder for future
+    membership_inference_medium: 0.4 # Placeholder for future
+
+  # SBERT model for semantic similarity (ensure you've installed sentence-transformers)
+  sbert_model_name: "sentence-transformers/all-MiniLM-L6-v2" # Good general-purpose model
+
+  # MLM Audit Settings
+  mlm_model_name: "bert-base-uncased" # Or "emilyalsentzer/Bio_ClinicalBERT" if you want a clinical MLM
+  mlm_masking_strategy: "around_phi" # "around_phi": masks tokens around original PHI
+  mlm_mask_window: 5 # Number of tokens to mask around original PHI boundaries
+  mlm_top_k_predictions: 10 # Number of top predictions to consider
+
+  # Membership Inference Simulation Settings (simplified for initial implementation)
+  # For more robust sim, might involve training classifiers, which is beyond this scope.
+  membership_sim_threshold: 0.1 # Example: If # of unique original non-PHI words > this threshold (as a fraction of total non-PHI)
+
+  # NEW: Automated Rarity Scan Settings
+  rarity_scan:
+    min_frequency: 3       # Minimum frequency for a non-PHI phrase to NOT be considered rare.
+                           # Adjust based on corpus size and desired sensitivity.
+    n_gram_range: [1, 3]   # Range of n-gram lengths (e.g., [1,3] for unigrams, bigrams, trigrams)
+
+
+  # Number of notes to sample for detailed logging/debugging during audit run
+  debug_sample_size: 5
+
+  # Path to the substitution_config.yaml, needed for residual PHI calculation logic
+  substitution_config_path: '../phi_substitution/substitution_config.yaml'
+

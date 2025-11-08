@@ -1,0 +1,16 @@
+Consultation Note
+
+Consultant: Dr. {{ CONSULTANT_NAME }}
+
+Date of consultation: {{ CONSULTATION_DATE }}
+
+Patient {{ PATIENT_NAME }} referred for evaluation of {{ PRIMARY_CONDITION_CODE }} ({{ PRIMARY_CONDITION_LABEL }}){% if SECONDARY_CONDITION_CODE and SECONDARY_CONDITION_LABEL %} and {{ SECONDARY_CONDITION_CODE }} ({{ SECONDARY_CONDITION_LABEL }}){% endif %}.
+.
+
+Summary: {{ CONSULTATION_SUMMARY }}
+
+Recommendations: {{ RECOMMENDATIONS }}
+
+Dr. {{ CONSULTANT_NAME }} expects follow-up in {{ FOLLOWUP_PERIOD }}.
+
+{{ CLOSING_REMARKS }}

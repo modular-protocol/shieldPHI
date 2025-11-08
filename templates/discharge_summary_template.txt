@@ -1,0 +1,18 @@
+Discharge Summary
+
+Patient {{ PATIENT_NAME }}, with Age: {{ AGE }} and Gender: {{ GENDER }}, was discharged from {{ FACILITY }} on {{ DISCHARGE_DATE }}.
+
+Primary diagnosis upon discharge: {{ PRIMARY_CONDITION_CODE }} ({{ PRIMARY_CONDITION_LABEL }}){% if SECONDARY_CONDITION_CODE and SECONDARY_CONDITION_LABEL %} and {{ SECONDARY_CONDITION_CODE }} ({{ SECONDARY_CONDITION_LABEL }}){% endif %}.
+
+Documents reviewed include:
+- Passport Number: {{ PASSPORT_NUMBER }}
+- SSN: {{ SSN }}
+
+
+During admission, patient was treated by Dr. {{ PROVIDER }} and adhered to prescribed medication regimen, including {{ MEDICATION_1 }}.
+
+Discharge instructions: {{ DISCHARGE_INSTRUCTIONS }}.
+
+{{ CLOSING_REMARKS }}
+
+Follow-up appointment set for {{ FOLLOWUP_DATE }}.
